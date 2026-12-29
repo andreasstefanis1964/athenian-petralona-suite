@@ -1,5 +1,11 @@
 *{box-sizing:border-box}
-:root{--pad:6vw;--rust:#994728;--ink:#342b25}
+:root{
+ --pad:6vw;
+ --terracotta:#a75549;
+ --rust:#864036;
+ --blush:#f5e8e1;
+ --ink:#342c29;
+}
 body{margin:0;color:var(--ink);background:#faf7f0;font:1rem Arial,sans-serif}
 a,button{color:inherit;text-decoration:none;cursor:pointer}
 button{border:none;background:none;padding:0;font:inherit}
@@ -138,7 +144,7 @@ nav{gap:1.75vw}
 .filters button[aria-pressed=true],#quote button{background:var(--rust);border-color:var(--rust);color:white}
 .maplayout,.travel,#seasons{display:grid;grid-template-columns:1.55fr 1fr;gap:4vw}
 #map{min-height:450px;z-index:0;background:#e8e4da}
-.spot{border-radius:50%;background:#a84929;color:white;border:2px solid white;display:grid;place-items:center;box-shadow:0 3px 8px #0004;font:bold 16px Arial}
+.spot{border-radius:50%;background:#ba6959;color:white;border:2px solid white;display:grid;place-items:center;box-shadow:0 3px 8px #0004;font:bold 16px Arial}
 .house{background:#30271e;font-size:22px}
 #destinations button{padding:18px 4px;justify-content:space-between;width:100%;text-align:left;border-bottom:1px solid #cdbfae}
 #destinations button:before{content:counter(point);color:#785a49;border:1px solid #cdbfae;border-radius:50%;min-width:28px;line-height:28px;text-align:center}
@@ -201,44 +207,52 @@ nav.open{display:grid}
 @media(max-width:390px){#categories button{flex:auto;font-size:.8rem;padding:11px 5px}#seasons button{padding-inline:3px}}
 
 
-:root{--green:#225448;--rust:#99482f;--ink:#302f29}
+
 body{background:#fcfaf5}
 #gallery,#arrival{background:#f4ede3}
-#location,#faq,#weather{background:#e8eee8}
+#location,#faq,#weather{background:var(--blush)}
 .hero:after{background:linear-gradient(90deg,rgba(34,24,16,.55),transparent 72%),linear-gradient(180deg,#201b15a3,transparent 37%,#29150824 60%,#191813ad)}
 #availability{padding:30px 7vw 20px;background:#f3ecdf;border-bottom:1px solid #e5ddcf}
 .roompanda{display:grid;grid-template-columns:1fr 1fr .75fr auto;gap:20px;align-items:end;max-width:1180px;margin:auto}
 .roompanda label{display:grid;gap:8px;min-width:0;font-size:.95rem;font-weight:bold}
 .roompanda select,.roompanda input{display:block;color:var(--ink);height:48px;width:100%;min-width:0;border:1px solid #baafa1;border-radius:6px;padding:8px 12px;background:#fffdf9;font:normal 1rem Arial}
-.roompanda .pill,.filters button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
-.roompanda .pill:hover{background:#123d32}
+.filters button[aria-pressed=true]{background:var(--rust);color:white;border-color:var(--rust)}
+
 #availability small{text-align:center;display:block;margin:16px 0 0;color:#63574f}
 #book{width:min(94vw,540px)}
 #book .roompanda{grid-template-columns:1fr 1fr;gap:12px}
 #book .roompanda .pill{grid-column:span 2}
 #book p{margin:12px 0;font-size:1rem}
 #book a{padding:11px;font-size:.95rem}
-#book #direct{background:none;color:var(--green);border:0;text-decoration:underline}
+[data-book],.roompanda .pill,#book #direct{
+ background:var(--terracotta);
+ color:white;
+ border:1px solid transparent;
+ transition:background-color .2s;
+}
+header [data-book],footer [data-book]{border-color:#fffaf0}
+[data-book]:hover,.roompanda .pill:hover,#book #direct:hover{background:var(--rust);color:white}
+[data-book]:focus-visible,.roompanda .pill:focus-visible,#book #direct:focus-visible{outline:3px solid currentColor;outline-offset:-5px}
 .rules{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .rules p{margin:0;font-size:1rem}
-.rules strong{color:var(--green);display:block;margin-bottom:8px}
+.rules strong{color:var(--rust);display:block;margin-bottom:8px}
 #categories button{padding:10px 17px}
-#categories button:hover{border-color:var(--green)}
+#categories button:hover{border-color:var(--rust)}
 #map{height:100%;min-height:0;position:absolute;inset:0}
 .mapbox{position:relative;min-height:485px;isolation:isolate;border-radius:12px;overflow:hidden}
-#overview{position:absolute;top:12px;right:12px;padding:10px 14px;border-radius:22px;background:white;color:var(--green);font-size:.875rem;box-shadow:0 2px 6px #0002}
-#destinations{position:relative;max-height:274px;overflow-y:auto;scrollbar-color:#879e91 transparent;scrollbar-width:thin}
+#overview{position:absolute;top:12px;right:12px;padding:10px 14px;border-radius:22px;background:white;color:var(--rust);font-size:.875rem;box-shadow:0 2px 6px #0002}
+#destinations{position:relative;max-height:274px;overflow-y:auto;scrollbar-color:#ba867e transparent;scrollbar-width:thin}
 #destinations button{gap:10px;padding:12px 5px}
-#destinations button[aria-pressed=true]:before,.spot.picked{background:var(--green)}
-.spot.picked{outline:4px solid #22544840}
-#destinations button[aria-pressed=true]{color:var(--green);background:#e8eee8}
-#routes,#duty,.selection{color:var(--green)}
-.selection{margin:20px 0;padding:16px;background:#e8eee8;border-radius:8px}
+#destinations button[aria-pressed=true]:before,.spot.picked{background:var(--rust)}
+.spot.picked{outline:4px solid #a7554940}
+#destinations button[aria-pressed=true]{color:var(--rust);background:var(--blush)}
+#routes,#duty,.selection{color:var(--rust)}
+.selection{margin:20px 0;padding:16px;background:var(--blush);border-radius:8px}
 #placeinfo{margin:6px 0 0;font-size:1rem;line-height:1.55}
 #duty:not([hidden]){display:inline-block;margin-top:12px;text-decoration:underline}
-footer{background:#203c34}
+footer{background:#703b34}
 .sitemap{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:36px auto;padding:40px 0;border-block:1px solid #fff4;text-align:left;max-width:1060px}
-.sitemap h3{font-size:1.55rem;color:#f1ceae;margin-bottom:20px}
+.sitemap h3{font-size:1.55rem;color:#ffdfd3;margin-bottom:20px}
 .sitemap a{display:block;padding:7px 0;font-size:1rem;width:fit-content}
 @media(min-width:1000px) and (min-height:750px){.hero{height:82svh;min-height:630px}h1{font-size:min(7.7vw,12svh)}}
 @media(max-width:950px){
@@ -283,7 +297,7 @@ footer{background:#203c34}
 .credits a{text-decoration:underline}
 html{scroll-padding-top:82px}
 header{position:fixed;inset:0 0 auto;z-index:1001;margin:0;padding:0 4.7vw;color:white;background:transparent;transition:background .22s,height .22s,box-shadow .22s}
-header.scrolled{background:#203c34;height:78px;border:none;box-shadow:0 3px 14px #0002}
+header.scrolled{background:var(--terracotta);height:78px;border:none;box-shadow:0 3px 14px #0002}
 header.scrolled .brand svg{height:46px}
 @media(max-width:1120px){
 header nav{top:100%;gap:16px}
