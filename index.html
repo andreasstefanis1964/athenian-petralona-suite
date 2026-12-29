@@ -14,14 +14,15 @@
 <symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
 <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></symbol>
 </defs></svg>
-<main>
-<section class="hero" id="home">
-<img id="cover" fetchpriority="high" src="COVER" alt="">
 <header>
 <a href="#home" class="brand"><svg viewBox="0 0 50 54" aria-hidden="true"><path d="M4 50V25a21 21 0 0 1 42 0v25ZM9 49V25a16 16 0 0 1 32 0v24M9 35h32M9 40q9-4 17 0t15 0M9 45q9-4 17 0t15 0M18 35a7 7 0 0 1 14 0M25 25v-7m-5 8-3-6m-1 10-5-3m19-1 3-6m1 10 5-3"/></svg><span>Athenian<small>PETRALONA SUITE</small></span></a>
 <nav id="links"><a href="#suite" data-t="The Suite|Η σουίτα"></a><a href="#gallery" data-t="Gallery|Φωτογραφίες"></a><a href="#amenities" data-t="Amenities|Παροχές"></a><a href="#location" data-t="Location|Τοποθεσία"></a><div class="more"><button id="more" aria-expanded="false" aria-controls="jump" data-t="More ⌄|Περισσότερα ⌄"></button><div id="jump" hidden><a href="#guide" data-t="Map &amp; weather|Χάρτης και καιρός"></a><a href="#arrival" data-t="Getting here|Πρόσβαση"></a><a href="#offers" data-t="Seasonal offers|Εποχικές προσφορές"></a><a href="#faq" data-t="FAQs|Συχνές ερωτήσεις"></a></div></div></nav>
 <div class="actions"><div class="langs"><a href="/" lang="en" aria-label="English">🇬🇧<span> EN</span></a><span>/</span><a href="/el/" lang="el" aria-label="Ελληνικά">🇬🇷<span> EL</span></a></div><button class="pill" data-book data-t="Book your stay|Κράτηση"></button><button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu">☰</button></div>
 </header>
+<main>
+<section class="hero" id="home">
+<img id="cover" fetchpriority="high" src="COVER" alt="">
+
 <div class="intro">
 <div class="eyebrow"><svg><use href="#pin"/></svg><span data-t="Petralona, Athens|Πετράλωνα, Αθήνα"></span></div>
 <h1>Athenian<br>Petralona <i>Suite</i></h1>
@@ -29,9 +30,19 @@
 </div>
 <div class="base"><a class="explore" href="#suite"><svg><use href="#arr"/></svg><span data-t="Explore the suite|Δείτε τη σουίτα"></span></a><div class="slider"><span id="current">01</span><div class="track"><div></div></div><span id="total"></span><button class="prev"><svg><use href="#arr"/></svg></button><button class="next"><svg><use href="#arr"/></svg></button></div></div>
 </section>
+<div id="availability">
+<form class="roompanda" action="https://book.roompanda.com/502712b4-e16d-48a4-8fe7-8381ffa9fc6e/rooms" method="get" target="_blank" rel="noopener">
+<input type="hidden" name="currency" value="EUR"><input type="hidden" name="lang" value="en">
+<label><span data-t="Check-in|Άφιξη"></span><input type="date" name="checkin" required></label>
+<label><span data-t="Check-out|Αναχώρηση"></span><input type="date" name="checkout" required></label>
+<label><span data-t="Adults|Ενήλικες"></span><select name="adults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<button class="pill" data-t="Check availability|Έλεγχος διαθεσιμότητας"></button>
+</form>
+<small data-t="Live rates and availability on RoomPanda · Opens in a new tab|Τιμές και διαθεσιμότητα στη RoomPanda · Ανοίγει σε νέα καρτέλα"></small>
+</div>
 <section class="split" id="suite"><article><div class="label" data-t="The suite|Η σουίτα"></div><h2 id="heading"></h2><p id="description"></p><button class="line" data-book data-t="Check availability|Έλεγχος διαθεσιμότητας"></button></article><img id="living" alt=""></section>
 <section id="gallery"><div class="title"><h2 data-t="Inside the suite|Οι χώροι μας"></h2><button class="line" id="all"><svg><use href="#grid"/></svg><span data-t="All photos|Όλες οι φωτογραφίες"></span></button></div><div class="tiles"></div></section>
-<section id="amenities"><div class="label" data-t="Amenities|Παροχές"></div><h2 data-t="At home in Petralona|Σαν στο σπίτι σας"></h2><ul></ul><p data-t="Check-in from 15:00 · Non-smoking apartment|Άφιξη από τις 15:00 · Δεν επιτρέπεται το κάπνισμα"></p></section>
+<section id="amenities"><div class="label" data-t="Amenities|Παροχές"></div><h2 data-t="At home in Petralona|Σαν στο σπίτι σας"></h2><ul></ul><div class="rules"><p><strong data-t="Arrival &amp; departure|Άφιξη και αναχώρηση"></strong><span id="hours"></span></p><p><strong data-t="House rules|Κανόνες διαμονής"></strong><span id="rulesText"></span></p></div></section>
 <section class="split" id="location"><img id="street" loading="lazy" alt=""><article><div class="label" data-t="Location|Τοποθεσία"></div><h2 data-t="Around Petralona|Στα Πετράλωνα"></h2><p id="neighbourhood"></p><p id="address"></p><a class="line" href="https://maps.google.com/?q=37.9675,23.7075278" target="_blank" rel="noopener" data-t="Open Google Maps|Δείτε στον χάρτη"></a></article></section>
 <section id="guide">
 <div class="label" data-t="Your local guide|Οδηγός πόλης"></div>
@@ -39,14 +50,18 @@
 <div id="weather">
 <div><strong data-t="Petralona forecast|Πρόγνωση για τα Πετράλωνα"></strong><small><a href="https://www.yr.no/en/forecast/daily-table/2-264371/Greece/Attica/Nomarch%C3%ADa%20Ath%C3%ADnas/Athens" target="_blank" rel="noopener">MET Norway</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></div>
 <div id="forecast" aria-live="polite" data-t="Loading forecast…|Φόρτωση πρόγνωσης…"></div></div>
-<div class="filters" id="categories"><button data-t="Sights|Αξιοθέατα"></button><button data-t="Going out|Διασκέδαση"></button><button data-t="Beaches|Παραλίες"></button></div>
-<div class="maplayout"><div id="map"></div><div class="places"><div id="destinations"></div>
+<div class="filters" id="categories"><button data-t="Sights|Αξιοθέατα"></button><button data-t="Going out|Διασκέδαση"></button><button data-t="Beaches|Παραλίες"></button><button data-t="Restaurants|Εστιατόρια"></button><button data-t="Tavernas|Ταβέρνες"></button><button data-t="Cafés|Καφέ"></button><button data-t="Bars|Μπαρ"></button><button data-t="Supermarkets|Σούπερ μάρκετ"></button><button data-t="Pharmacies|Φαρμακεία"></button></div>
+<div class="maplayout"><div class="mapbox"><div id="map"></div><button id="overview" data-t="Show all pins|Όλα τα σημεία"></button></div><div class="places"><div id="destinations"></div>
 <small data-t="Approximate straight-line distances from the suite.|Ενδεικτικές αποστάσεις σε ευθεία γραμμή από τη σουίτα."></small>
-<p id="placeinfo" aria-live="polite"></p>
+<div class="selection"><strong id="placeName"></strong><p id="placeinfo" aria-live="polite"></p>
+<a hidden id="duty" href="https://fsa-efimeries.gr/" rel="noopener" target="_blank" data-t="Find an on-duty pharmacy (FSA)|Βρείτε εφημερεύον φαρμακείο (ΦΣΑ)"></a></div>
 <strong data-t="Directions from the suite|Διαδρομή από τη σουίτα"></strong>
 <div id="routes"><a data-t="Walk|Με τα πόδια"></a><a data-t="Transit|Με ΜΜΜ"></a><a data-t="Drive|Με ΙΧ"></a></div></div></div>
 </section>
 <section id="arrival"><div class="label" data-t="Getting here|Πρόσβαση"></div><h2 data-t="Arriving in Petralona|Πώς θα έρθετε"></h2>
+<div class="filters" id="startPlaces"><button data-t="Petralona station|Σταθμός Πετράλωνα"></button><button data-t="Athens airport|Αεροδρόμιο Αθήνας"></button><button data-t="Piraeus port|Λιμάνι Πειραιά"></button></div>
+<div id="arrivalMap"></div>
+<div id="journey"><p aria-live="polite"></p><a class="line" data-t="Directions to the suite|Διαδρομή προς τη σουίτα"></a></div>
 <div class="travel"><article><h3 data-t="From Athens airport|Από το αεροδρόμιο"></h3>
 <p data-t="Fly to Athens International Airport (ATH). Follow the train signs and take Metro Line 3 towards Dimotiko Theatro. At Monastiraki, change to Line 1 towards Piraeus. Get off at Petralona, two stops later. The suite is about a five-minute walk away.|Προσγειωθείτε στο «Ελευθέριος Βενιζέλος» (ATH). Ακολουθήστε τις πινακίδες για το μετρό και πάρτε τη γραμμή 3 προς Δημοτικό Θέατρο. Στο Μοναστηράκι αλλάξτε στη γραμμή 1 προς Πειραιά. Κατεβείτε δύο στάσεις μετά, στα Πετράλωνα. Η σουίτα απέχει περίπου πέντε λεπτά με τα πόδια."></p>
 <a class="line" href="https://www.stasy.gr/en/timetables/line-3/" data-t="Check Metro schedules|Δρομολόγια μετρό"></a>
@@ -60,11 +75,17 @@
 <label><span data-t="Check-in|Άφιξη"></span><input type="date" name="arrival" required></label>
 <label><span data-t="Check-out|Αναχώρηση"></span><input type="date" name="departure" required></label>
 <label><span data-t="Guests|Άτομα"></span><select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
-<button class="pill" data-t="Request on WhatsApp|Αίτημα στο WhatsApp"></button></form></section>
+<button class="pill" data-t="Request on WhatsApp|Αίτημα στο WhatsApp"></button></form><details class="credits"><summary data-t="Seasonal photography credits|Φωτογραφίες εποχών και άδειες"></summary><div id="photographers"></div></details></section>
 <section id="faq"><div class="label" data-t="FAQs|Χρήσιμες πληροφορίες"></div><h2 data-t="Frequently asked questions|Συχνές ερωτήσεις"></h2><div id="answers"></div></section>
 </main>
-<footer><h2>Athenian Petralona Suite</h2><button class="pill" data-book data-t="Book your stay|Κράτηση"></button><p><a id="wa"></a></p><span data-t="Registration number|Αριθμός μητρώου"></span> 00002902115</footer>
-<dialog id="book"><button class="close">×</button><h2 data-t="Book your stay|Κάντε κράτηση"></h2><p data-t="Choose where to check dates and prices.|Επιλέξτε πού θα δείτε διαθεσιμότητα και τιμές."></p><a id="direct" data-t="Book direct|Απευθείας κράτηση"></a><a id="airbnb">Airbnb</a><a id="booking">Booking.com</a></dialog>
+<footer id="contact"><h2>Athenian Petralona Suite</h2><button class="pill" data-book data-t="Book your stay|Κράτηση"></button><p><a id="wa"></a></p><div class="sitemap">
+<div><h3 data-t="Site map|Χάρτης ιστοσελίδας"></h3>
+<a href="#home" data-t="Home|Αρχική"></a><a href="#suite" data-t="The suite|Η σουίτα"></a><a href="#gallery" data-t="Gallery|Φωτογραφίες"></a><a href="#amenities" data-t="Amenities|Παροχές"></a></div>
+<div><h3 data-t="Explore|Εξερεύνηση"></h3>
+<a href="#location" data-t="Neighbourhood|Η γειτονιά"></a><a href="#guide" data-t="Map &amp; weather|Χάρτης και καιρός"></a><a href="#arrival" data-t="Getting here|Πρόσβαση"></a><a href="#faq" data-t="FAQs|Συχνές ερωτήσεις"></a></div>
+<div><h3 data-t="Plan your stay|Διαμονή"></h3><a href="#availability" data-t="Direct booking|Απευθείας κράτηση"></a><a href="#offers" data-t="Seasonal offers|Εποχικές προσφορές"></a><a id="footPhone"></a><a id="footChat" data-t="Contact via WhatsApp|Επικοινωνία στο WhatsApp"></a></div></div>
+<span data-t="Registration number|Αριθμός μητρώου"></span> 00002902115</footer>
+<dialog id="book"><button class="close">×</button><h2 data-t="Book your stay|Κάντε κράτηση"></h2><p data-t="Search directly on RoomPanda|Αναζήτηση στη RoomPanda"></p><div id="bookWidget"></div><a id="direct" data-t="RoomPanda · Other options|RoomPanda · Άλλες επιλογές"></a><a id="airbnb">Airbnb</a><a id="booking">Booking.com</a></dialog>
 <dialog id="viewer"><button class="close">×</button><img alt=""><div class="slider"><button class="prev"><svg><use href="#arr"/></svg></button><span aria-live="polite"></span><button class="next"><svg><use href="#arr"/></svg></button></div></dialog>
 <script>const data=CONTENT;
 /*APP*/</script></body></html>

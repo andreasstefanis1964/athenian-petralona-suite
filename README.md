@@ -13,3 +13,10 @@ First five photos form the slideshow. The second appears in the suite section, a
 The Worker provides /weather via MET Norway Locationforecast. Local static previews display the fallback link. The map uses Leaflet 1.9.4 and OpenStreetMap tiles. Distances are approximate straight-line estimates. Update points and coordinates in app.js.
 
 Edit the FAQ and seasonal offers in Sanity. Keep the four seasons in spring, summer, autumn, winter order. Arrival month controls the season. Run `node test.mjs` to check all months. A visitor sends the prepared WhatsApp message themselves. No offers are automatically applied.
+
+## Bookings and navigation
+The direct field in Sanity is the RoomPanda property URL. The bilingual date and adult forms send GET requests to its rooms page. The provider handles availability, prices and checkout. Keep the static HTML fallback in sync if changing properties.
+
+The POI coordinates in app.js are derived from © OpenStreetMap contributors (https://www.openstreetmap.org/copyright, ODbL 1.0) and the original visitor guide. The coordinates are approximate and the list is curated, not a live business directory. Refresh addresses before launch. The arrival map uses separate departure points. Google Maps computes routes.
+
+Season photos and licence links are in seasonalImages in app.js and shown under the quote form. Keep attribution when changing photos. The house rules and arrival summary read the stable keys faq1, faq3 and faq4. Edit these FAQ entries in place.

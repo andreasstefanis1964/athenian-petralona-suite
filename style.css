@@ -200,3 +200,98 @@ nav.open{display:grid}
 }
 @media(max-width:390px){#categories button{flex:auto;font-size:.8rem;padding:11px 5px}#seasons button{padding-inline:3px}}
 
+
+:root{--green:#225448;--rust:#99482f;--ink:#302f29}
+body{background:#fcfaf5}
+#gallery,#arrival{background:#f4ede3}
+#location,#faq,#weather{background:#e8eee8}
+.hero:after{background:linear-gradient(90deg,rgba(34,24,16,.55),transparent 72%),linear-gradient(180deg,#201b15a3,transparent 37%,#29150824 60%,#191813ad)}
+#availability{padding:30px 7vw 20px;background:#f3ecdf;border-bottom:1px solid #e5ddcf}
+.roompanda{display:grid;grid-template-columns:1fr 1fr .75fr auto;gap:20px;align-items:end;max-width:1180px;margin:auto}
+.roompanda label{display:grid;gap:8px;min-width:0;font-size:.95rem;font-weight:bold}
+.roompanda select,.roompanda input{display:block;color:var(--ink);height:48px;width:100%;min-width:0;border:1px solid #baafa1;border-radius:6px;padding:8px 12px;background:#fffdf9;font:normal 1rem Arial}
+.roompanda .pill,.filters button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+.roompanda .pill:hover{background:#123d32}
+#availability small{text-align:center;display:block;margin:16px 0 0;color:#63574f}
+#book{width:min(94vw,540px)}
+#book .roompanda{grid-template-columns:1fr 1fr;gap:12px}
+#book .roompanda .pill{grid-column:span 2}
+#book p{margin:12px 0;font-size:1rem}
+#book a{padding:11px;font-size:.95rem}
+#book #direct{background:none;color:var(--green);border:0;text-decoration:underline}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.rules p{margin:0;font-size:1rem}
+.rules strong{color:var(--green);display:block;margin-bottom:8px}
+#categories button{padding:10px 17px}
+#categories button:hover{border-color:var(--green)}
+#map{height:100%;min-height:0;position:absolute;inset:0}
+.mapbox{position:relative;min-height:485px;isolation:isolate;border-radius:12px;overflow:hidden}
+#overview{position:absolute;top:12px;right:12px;padding:10px 14px;border-radius:22px;background:white;color:var(--green);font-size:.875rem;box-shadow:0 2px 6px #0002}
+#destinations{position:relative;max-height:274px;overflow-y:auto;scrollbar-color:#879e91 transparent;scrollbar-width:thin}
+#destinations button{gap:10px;padding:12px 5px}
+#destinations button[aria-pressed=true]:before,.spot.picked{background:var(--green)}
+.spot.picked{outline:4px solid #22544840}
+#destinations button[aria-pressed=true]{color:var(--green);background:#e8eee8}
+#routes,#duty,.selection{color:var(--green)}
+.selection{margin:20px 0;padding:16px;background:#e8eee8;border-radius:8px}
+#placeinfo{margin:6px 0 0;font-size:1rem;line-height:1.55}
+#duty:not([hidden]){display:inline-block;margin-top:12px;text-decoration:underline}
+footer{background:#203c34}
+.sitemap{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:36px auto;padding:40px 0;border-block:1px solid #fff4;text-align:left;max-width:1060px}
+.sitemap h3{font-size:1.55rem;color:#f1ceae;margin-bottom:20px}
+.sitemap a{display:block;padding:7px 0;font-size:1rem;width:fit-content}
+@media(min-width:1000px) and (min-height:750px){.hero{height:82svh;min-height:630px}h1{font-size:min(7.7vw,12svh)}}
+@media(max-width:950px){
+.roompanda{grid-template-columns:1fr 1fr}
+.roompanda .pill{grid-column:span 2}
+.mapbox{min-height:380px}
+}
+@media(max-width:680px){
+.mapbox{min-height:335px}
+.rules{grid-template-columns:1fr}
+.sitemap{grid-template-columns:1fr 1fr;gap:28px 14px}
+.sitemap h3{font-size:1.23rem;letter-spacing:-.03em}
+.sitemap a{font-size:.92rem}
+.sitemap div:last-child{grid-column:span 2}
+#categories button{padding:9px 10px;font-size:.84rem;flex-grow:1}
+#categories{gap:7px}
+#book{padding:42px 18px 22px}
+#book h2{font-size:2rem}
+.roompanda{gap:10px}
+.roompanda input,.roompanda select{font-size:.91rem;padding:6px}
+#availability{padding:26px 5vw}
+#destinations{max-height:210px}
+}
+
+#arrivalMap{height:clamp(325px,32vw,455px);z-index:0;border-radius:12px}
+#startPlaces{display:flex;flex-wrap:wrap;gap:10px;margin:32px 0 18px}
+#journey{display:flex;align-items:center;gap:24px;justify-content:space-between}
+#journey a{flex-shrink:0}
+#journey p{font-size:1rem}
+@media(max-width:680px){
+#startPlaces button{padding:10px;font-size:.875rem;flex:auto}
+#journey{display:block}
+#journey p{margin:18px 0 6px}
+}
+#seasons button{overflow:hidden;padding:0 0 22px;display:flex;flex-direction:column;align-items:center}
+#seasons button img{width:100%;aspect-ratio:1.55;display:block;object-fit:cover;margin-bottom:20px}
+#seasons button small{padding-inline:6px}
+#seasons button[aria-pressed=true]{box-shadow:0 0 0 2px var(--rust);background:#f8e9dc}
+.credits{border:none;margin-top:12px}
+.credits summary{font-size:.875rem;justify-content:start;gap:12px}
+.credits p{font-size:.875rem;margin:5px 0}
+.credits a{text-decoration:underline}
+html{scroll-padding-top:82px}
+header{position:fixed;inset:0 0 auto;z-index:1001;margin:0;padding:0 4.7vw;color:white;background:transparent;transition:background .22s,height .22s,box-shadow .22s}
+header.scrolled{background:#203c34;height:78px;border:none;box-shadow:0 3px 14px #0002}
+header.scrolled .brand svg{height:46px}
+@media(max-width:1120px){
+header nav{top:100%;gap:16px}
+}
+@media(max-width:680px){
+header{padding:0 4vw}
+header.scrolled{height:68px}
+html{scroll-padding-top:72px}
+#seasons button strong{font-size:1.32rem}
+#seasons button img{margin-bottom:14px}
+}

@@ -6,11 +6,95 @@
   "booking": "https://www.booking.com/hotel/gr/athenian-retreat.en-gb.html",
   "descriptionEl": "Ανοίξτε την μπαλκονόπορτα, φτιάξτε καφέ και μπείτε στον ρυθμό των Πετραλώνων. Το διαμέρισμα του πρώτου ορόφου διαθέτει δύο υπνοδωμάτια με διπλά κρεβάτια και έναν διπλό καναπέ κρεβάτι στο σαλόνι. Η κουζίνα έχει ό,τι χρειάζεστε για τα βράδια στο σπίτι.",
   "descriptionEn": "Open the balcony door, make a coffee and settle into the rhythm of Petralona. This first-floor apartment has two bedrooms with double beds and a sofa bed in the living room. For evenings in, there’s a fully equipped kitchen and a dining area.",
-  "direct": "https://ibe.channex.io/online-booking-athenian-petralona-suite?lang=en",
+  "direct": "https://book.roompanda.com/502712b4-e16d-48a4-8fe7-8381ffa9fc6e",
+  "faq": [
+    {
+      "_key": "faq0",
+      "_type": "faqItem",
+      "bodyEl": "Έως έξι άτομα, σε δύο υπνοδωμάτια με διπλά κρεβάτια και έναν διπλό καναπέ κρεβάτι στο καθιστικό.",
+      "bodyEn": "Up to six guests, with two double beds in separate bedrooms and a double sofa bed in the living room.",
+      "titleEl": "Πόσα άτομα μπορούν να μείνουν;",
+      "titleEn": "How many people can stay?"
+    },
+    {
+      "_key": "faq1",
+      "_type": "faqItem",
+      "bodyEl": "Η άφιξη γίνεται συνήθως από τις 15:00. Η αναχώρηση είναι συνήθως μεταξύ 10:30 και 12:00, ανάλογα με την πλατφόρμα κράτησης. Δείτε την ακριβή ώρα στην επιβεβαίωση της κράτησής σας.",
+      "bodyEn": "Check-in usually starts at 15:00. Check-out is typically between 10:30 and 12:00, depending on the booking channel. See your booking confirmation for the exact time.",
+      "titleEl": "Τι ώρα γίνεται η άφιξη και η αναχώρηση;",
+      "titleEn": "What are the check-in and check-out times?"
+    },
+    {
+      "_key": "faq2",
+      "_type": "faqItem",
+      "bodyEl": "Ο σταθμός Πετράλωνα απέχει περίπου πέντε λεπτά με τα πόδια. Με τη γραμμή 1 προς Κηφισιά θα φτάσετε στο Θησείο και το Μοναστηράκι.",
+      "bodyEn": "Petralona station is about five minutes away on foot. Take Line 1 towards Kifisia for Thissio and Monastiraki.",
+      "titleEl": "Πόσο κοντά είναι το μετρό;",
+      "titleEn": "How far is the metro?"
+    },
+    {
+      "_key": "faq3",
+      "_type": "faqItem",
+      "bodyEl": "Συνήθως δεχόμαστε μικρά κατοικίδια, ανάλογα με τους όρους της καταχώρισης. Ενδέχεται να ισχύει μικρή χρέωση ανά διαμονή. Επιβεβαιώστε τους όρους πριν από την κράτηση.",
+      "bodyEn": "Small pets are generally welcome, depending on the listing. A small fee per stay may apply. Please confirm the terms before booking.",
+      "titleEl": "Επιτρέπονται τα κατοικίδια;",
+      "titleEn": "Are pets welcome?"
+    },
+    {
+      "_key": "faq4",
+      "_type": "faqItem",
+      "bodyEl": "Το κάπνισμα δεν επιτρέπεται μέσα στο διαμέρισμα.",
+      "bodyEn": "Smoking is not permitted inside the apartment.",
+      "titleEl": "Επιτρέπεται το κάπνισμα;",
+      "titleEn": "Is smoking allowed?"
+    },
+    {
+      "_key": "faq5",
+      "_type": "faqItem",
+      "bodyEl": "Επιλέξτε εποχή, συμπληρώστε ημερομηνίες και αριθμό επισκεπτών και στείλτε το μήνυμα στο WhatsApp. Το αίτημα δεν αποτελεί κράτηση.",
+      "bodyEn": "Choose a season, add your dates and number of guests, then send the message on WhatsApp. Your enquiry does not reserve the apartment.",
+      "titleEl": "Πώς ζητώ εποχική προσφορά;",
+      "titleEn": "How do I request a seasonal rate?"
+    }
+  ],
   "headingEl": "Μια ζεστή γωνιά της Αθήνας",
   "headingEn": "A cosy corner of Athens",
   "neighbourhoodEl": "Ανακαλύψτε τα καφέ και τις ταβέρνες των Πετραλώνων ή ανεβείτε στα μονοπάτια του λόφου Φιλοπάππου για να δείτε την Αθήνα από ψηλά. Ο σταθμός Πετράλωνα απέχει περίπου πέντε λεπτά με τα πόδια.",
   "neighbourhoodEn": "Walk to the cafés and tavernas of Petralona or follow the paths up Philopappos Hill for views across Athens. Petralona metro station is about five minutes away on foot.",
+  "offers": [
+    {
+      "_key": "offers0",
+      "_type": "offersItem",
+      "bodyEl": "Μάρτιος – Μάιος",
+      "bodyEn": "March – May",
+      "titleEl": "Άνοιξη",
+      "titleEn": "Spring"
+    },
+    {
+      "_key": "offers1",
+      "_type": "offersItem",
+      "bodyEl": "Ιούνιος – Αύγουστος",
+      "bodyEn": "June – August",
+      "titleEl": "Καλοκαίρι",
+      "titleEn": "Summer"
+    },
+    {
+      "_key": "offers2",
+      "_type": "offersItem",
+      "bodyEl": "Σεπτέμβριος – Νοέμβριος",
+      "bodyEn": "September – November",
+      "titleEl": "Φθινόπωρο",
+      "titleEn": "Autumn"
+    },
+    {
+      "_key": "offers3",
+      "_type": "offersItem",
+      "bodyEl": "Δεκέμβριος – Φεβρουάριος",
+      "bodyEn": "December – February",
+      "titleEl": "Χειμώνας",
+      "titleEn": "Winter"
+    }
+  ],
   "photos": [
     {
       "_key": "photo20",
@@ -144,89 +228,5 @@
     }
   ],
   "title": "Athenian Petralona Suite",
-  "whatsapp": "+30 694 460 3048",
-  "offers": [
-    {
-      "_key": "offers0",
-      "_type": "offersItem",
-      "titleEn": "Spring",
-      "titleEl": "Άνοιξη",
-      "bodyEn": "March – May",
-      "bodyEl": "Μάρτιος – Μάιος"
-    },
-    {
-      "_key": "offers1",
-      "_type": "offersItem",
-      "titleEn": "Summer",
-      "titleEl": "Καλοκαίρι",
-      "bodyEn": "June – August",
-      "bodyEl": "Ιούνιος – Αύγουστος"
-    },
-    {
-      "_key": "offers2",
-      "_type": "offersItem",
-      "titleEn": "Autumn",
-      "titleEl": "Φθινόπωρο",
-      "bodyEn": "September – November",
-      "bodyEl": "Σεπτέμβριος – Νοέμβριος"
-    },
-    {
-      "_key": "offers3",
-      "_type": "offersItem",
-      "titleEn": "Winter",
-      "titleEl": "Χειμώνας",
-      "bodyEn": "December – February",
-      "bodyEl": "Δεκέμβριος – Φεβρουάριος"
-    }
-  ],
-  "faq": [
-    {
-      "_key": "faq0",
-      "_type": "faqItem",
-      "titleEn": "How many people can stay?",
-      "titleEl": "Πόσα άτομα μπορούν να μείνουν;",
-      "bodyEn": "Up to six guests, with two double beds in separate bedrooms and a double sofa bed in the living room.",
-      "bodyEl": "Έως έξι άτομα, σε δύο υπνοδωμάτια με διπλά κρεβάτια και έναν διπλό καναπέ κρεβάτι στο καθιστικό."
-    },
-    {
-      "_key": "faq1",
-      "_type": "faqItem",
-      "titleEn": "What time can I check in?",
-      "titleEl": "Τι ώρα μπορώ να κάνω check-in;",
-      "bodyEn": "Check-in starts at 15:00. If you plan to arrive earlier, contact us before your trip to check availability.",
-      "bodyEl": "Η άφιξη γίνεται από τις 15:00. Αν σκοπεύετε να φτάσετε νωρίτερα, επικοινωνήστε μαζί μας για να ελέγξουμε τη διαθεσιμότητα."
-    },
-    {
-      "_key": "faq2",
-      "_type": "faqItem",
-      "titleEn": "How far is the metro?",
-      "titleEl": "Πόσο κοντά είναι το μετρό;",
-      "bodyEn": "Petralona station is about five minutes away on foot. Take Line 1 towards Kifisia for Thissio and Monastiraki.",
-      "bodyEl": "Ο σταθμός Πετράλωνα απέχει περίπου πέντε λεπτά με τα πόδια. Με τη γραμμή 1 προς Κηφισιά θα φτάσετε στο Θησείο και το Μοναστηράκι."
-    },
-    {
-      "_key": "faq3",
-      "_type": "faqItem",
-      "titleEn": "Are pets welcome?",
-      "titleEl": "Επιτρέπονται τα κατοικίδια;",
-      "bodyEn": "Small pets are welcome. Contact us before booking to confirm the charge for your stay.",
-      "bodyEl": "Δεχόμαστε μικρά κατοικίδια. Επικοινωνήστε μαζί μας πριν από την κράτηση για να επιβεβαιώσετε την πρόσθετη χρέωση."
-    },
-    {
-      "_key": "faq4",
-      "_type": "faqItem",
-      "titleEn": "Is smoking allowed?",
-      "titleEl": "Επιτρέπεται το κάπνισμα;",
-      "bodyEn": "Smoking is not permitted inside the apartment.",
-      "bodyEl": "Το κάπνισμα δεν επιτρέπεται μέσα στο διαμέρισμα."
-    },
-    {
-      "_key": "faq5",
-      "_type": "faqItem",
-      "titleEn": "How do I request a seasonal rate?",
-      "titleEl": "Πώς ζητώ εποχική προσφορά;",
-      "bodyEn": "Choose a season, add your dates and number of guests, then send the message on WhatsApp. Your enquiry does not reserve the apartment.",
-      "bodyEl": "Επιλέξτε εποχή, συμπληρώστε ημερομηνίες και αριθμό επισκεπτών και στείλτε το μήνυμα στο WhatsApp. Το αίτημα δεν αποτελεί κράτηση."
-    }
-  ]
+  "whatsapp": "+30 694 460 3048"
 }
