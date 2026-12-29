@@ -328,3 +328,6 @@ footer .brand:hover{text-decoration:none}
 @media(max-width:980px){#comments{grid-template-columns:1fr 1fr}}
 @media(max-width:650px){#comments{grid-template-columns:1fr}#comments article{padding:21px}}
 
+.site-credit{margin-top:20px;font-size:.875rem;line-height:1.75;color:#ffebe3}
+.site-credit a{display:inline-block;max-width:100%;font-weight:600;color:white;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#efb8ab}
+.site-credit a:hover,.site-credit a:focus-visible{text-decoration-color:white}
