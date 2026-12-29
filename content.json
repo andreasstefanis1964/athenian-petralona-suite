@@ -1,0 +1,148 @@
+{
+  "title": "Athenian Petralona Suite",
+  "headingEn": "A cosy corner of Athens",
+  "headingEl": "Μια ζεστή γωνιά της Αθήνας",
+  "descriptionEn": "Open the balcony door, make a coffee and settle into the rhythm of Petralona. This first-floor apartment has two bedrooms with double beds and a sofa bed in the living room. For evenings in, there’s a fully equipped kitchen and a dining area.",
+  "descriptionEl": "Ανοίξτε την μπαλκονόπορτα, φτιάξτε καφέ και μπείτε στον ρυθμό των Πετραλώνων. Το διαμέρισμα του πρώτου ορόφου διαθέτει δύο υπνοδωμάτια με διπλά κρεβάτια και έναν διπλό καναπέ κρεβάτι στο σαλόνι. Η κουζίνα έχει ό,τι χρειάζεστε για τα βράδια στο σπίτι.",
+  "neighbourhoodEn": "Walk to the cafés and tavernas of Petralona or follow the paths up Philopappos Hill for views across Athens. Petralona metro station is about five minutes away on foot.",
+  "neighbourhoodEl": "Ανακαλύψτε τα καφέ και τις ταβέρνες των Πετραλώνων ή ανεβείτε στα μονοπάτια του λόφου Φιλοπάππου για να δείτε την Αθήνα από ψηλά. Ο σταθμός Πετράλωνα απέχει περίπου πέντε λεπτά με τα πόδια.",
+  "amenitiesEn": "Free Wi-Fi\nAir conditioning\nIndependent heating\nPrivate balcony\nCoffee machine\nDishwasher\nWashing machine\nShower & toiletries\nFlat-screen TV",
+  "amenitiesEl": "Δωρεάν Wi-Fi\nΚλιματισμός\nΑυτόνομη θέρμανση\nΙδιωτικό μπαλκόνι\nΚαφετιέρα\nΠλυντήριο πιάτων\nΠλυντήριο ρούχων\nΝτους και είδη περιποίησης\nΤηλεόραση επίπεδης οθόνης",
+  "address": "12 Athineou, Petralona, Athens 118 53",
+  "whatsapp": "+30 694 460 3048",
+  "direct": "https://ibe.channex.io/online-booking-athenian-petralona-suite?lang=en",
+  "airbnb": "https://www.airbnb.com/rooms/1268841931911870423",
+  "booking": "https://www.booking.com/hotel/gr/athenian-retreat.en-gb.html",
+  "photos": [
+    {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-20b479b0e072db385441b3159fd6442d9ebf9758-6070x4552-webp"
+      },
+      "_key": "photo20",
+      "en": "Sunlit bedroom",
+      "el": "Φωτεινό υπνοδωμάτιο"
+    },
+    {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-aacb39e94a501b12dd420a8ecb443dd8b500dbd1-6000x4000-webp"
+      },
+      "_key": "photo2",
+      "en": "Living room",
+      "el": "Καθιστικό"
+    },
+    {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-63eaae7dbfefa262b19217fbe3aa5c1463400a88-6226x4670-webp"
+      },
+      "_key": "photo4",
+      "en": "Second bedroom",
+      "el": "Δεύτερο υπνοδωμάτιο"
+    },
+    {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-60dba20e912dc0a6bf9c550f014d9cef727f3875-3829x5095-webp"
+      },
+      "_key": "photo17",
+      "en": "Kitchen",
+      "el": "Κουζίνα"
+    },
+    {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-d53f69812c689f04f00610173e3cb04825bbcaf2-3495x5243-webp"
+      },
+      "_key": "photo7",
+      "en": "Private balcony",
+      "el": "Ιδιωτικό μπαλκόνι"
+    },
+    {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-b68f8e3c74abc05b99c28b2c4430438d51511a58-3680x5520-webp"
+      },
+      "_key": "photo15",
+      "en": "Dining area",
+      "el": "Τραπεζαρία"
+    },
+    {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-47184d7bc201726a9b2dbb1872c8f0e597a9f44d-7052x5288-webp"
+      },
+      "_key": "photo1",
+      "en": "Double bed",
+      "el": "Διπλό κρεβάτι"
+    },
+    {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-b0d5ade0b40fe92ae84bf90b9e2bde25cb1abc92-3833x5110-webp"
+      },
+      "_key": "photo18",
+      "en": "Kitchen appliances",
+      "el": "Εξοπλισμός κουζίνας"
+    },
+    {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-f764fc3339aad2eb2c439e91c99b9daf381766cb-4247x6371-webp"
+      },
+      "_key": "photo21",
+      "en": "Bathroom",
+      "el": "Μπάνιο"
+    },
+    {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-fed39964a66146f5860afd3bce8af3e4cacbd7c1-3825x5738-webp"
+      },
+      "_key": "photo5",
+      "en": "Sofa bed",
+      "el": "Καναπές κρεβάτι"
+    },
+    {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-056c23aec23322c21d835d8dba87a40fc581248e-3829x5743-webp"
+      },
+      "_key": "photo19",
+      "en": "Bedroom by the window",
+      "el": "Υπνοδωμάτιο με παράθυρο"
+    },
+    {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-f06a6ecb670a93cf8f6941e166718548d8ddbc97-3829x5743-webp"
+      },
+      "_key": "photo22",
+      "en": "Washing machine",
+      "el": "Πλυντήριο ρούχων"
+    },
+    {
+      "_type": "image",
+      "asset": {
+        "_type": "reference",
+        "_ref": "image-71750092003e853ff6608f9f0030677a4599fb32-960x600-webp"
+      },
+      "_key": "photo25",
+      "en": "Petralona",
+      "el": "Πετράλωνα"
+    }
+  ]
+}
