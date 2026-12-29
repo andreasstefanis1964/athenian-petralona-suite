@@ -1,148 +1,232 @@
 {
-  "title": "Athenian Petralona Suite",
-  "headingEn": "A cosy corner of Athens",
-  "headingEl": "Μια ζεστή γωνιά της Αθήνας",
-  "descriptionEn": "Open the balcony door, make a coffee and settle into the rhythm of Petralona. This first-floor apartment has two bedrooms with double beds and a sofa bed in the living room. For evenings in, there’s a fully equipped kitchen and a dining area.",
-  "descriptionEl": "Ανοίξτε την μπαλκονόπορτα, φτιάξτε καφέ και μπείτε στον ρυθμό των Πετραλώνων. Το διαμέρισμα του πρώτου ορόφου διαθέτει δύο υπνοδωμάτια με διπλά κρεβάτια και έναν διπλό καναπέ κρεβάτι στο σαλόνι. Η κουζίνα έχει ό,τι χρειάζεστε για τα βράδια στο σπίτι.",
-  "neighbourhoodEn": "Walk to the cafés and tavernas of Petralona or follow the paths up Philopappos Hill for views across Athens. Petralona metro station is about five minutes away on foot.",
-  "neighbourhoodEl": "Ανακαλύψτε τα καφέ και τις ταβέρνες των Πετραλώνων ή ανεβείτε στα μονοπάτια του λόφου Φιλοπάππου για να δείτε την Αθήνα από ψηλά. Ο σταθμός Πετράλωνα απέχει περίπου πέντε λεπτά με τα πόδια.",
-  "amenitiesEn": "Free Wi-Fi\nAir conditioning\nIndependent heating\nPrivate balcony\nCoffee machine\nDishwasher\nWashing machine\nShower & toiletries\nFlat-screen TV",
-  "amenitiesEl": "Δωρεάν Wi-Fi\nΚλιματισμός\nΑυτόνομη θέρμανση\nΙδιωτικό μπαλκόνι\nΚαφετιέρα\nΠλυντήριο πιάτων\nΠλυντήριο ρούχων\nΝτους και είδη περιποίησης\nΤηλεόραση επίπεδης οθόνης",
   "address": "12 Athineou, Petralona, Athens 118 53",
-  "whatsapp": "+30 694 460 3048",
-  "direct": "https://ibe.channex.io/online-booking-athenian-petralona-suite?lang=en",
   "airbnb": "https://www.airbnb.com/rooms/1268841931911870423",
+  "amenitiesEl": "Δωρεάν Wi-Fi\nΚλιματισμός\nΑυτόνομη θέρμανση\nΙδιωτικό μπαλκόνι\nΚαφετιέρα\nΠλυντήριο πιάτων\nΠλυντήριο ρούχων\nΝτους και είδη περιποίησης\nΤηλεόραση επίπεδης οθόνης",
+  "amenitiesEn": "Free Wi-Fi\nAir conditioning\nIndependent heating\nPrivate balcony\nCoffee machine\nDishwasher\nWashing machine\nShower & toiletries\nFlat-screen TV",
   "booking": "https://www.booking.com/hotel/gr/athenian-retreat.en-gb.html",
+  "descriptionEl": "Ανοίξτε την μπαλκονόπορτα, φτιάξτε καφέ και μπείτε στον ρυθμό των Πετραλώνων. Το διαμέρισμα του πρώτου ορόφου διαθέτει δύο υπνοδωμάτια με διπλά κρεβάτια και έναν διπλό καναπέ κρεβάτι στο σαλόνι. Η κουζίνα έχει ό,τι χρειάζεστε για τα βράδια στο σπίτι.",
+  "descriptionEn": "Open the balcony door, make a coffee and settle into the rhythm of Petralona. This first-floor apartment has two bedrooms with double beds and a sofa bed in the living room. For evenings in, there’s a fully equipped kitchen and a dining area.",
+  "direct": "https://ibe.channex.io/online-booking-athenian-petralona-suite?lang=en",
+  "headingEl": "Μια ζεστή γωνιά της Αθήνας",
+  "headingEn": "A cosy corner of Athens",
+  "neighbourhoodEl": "Ανακαλύψτε τα καφέ και τις ταβέρνες των Πετραλώνων ή ανεβείτε στα μονοπάτια του λόφου Φιλοπάππου για να δείτε την Αθήνα από ψηλά. Ο σταθμός Πετράλωνα απέχει περίπου πέντε λεπτά με τα πόδια.",
+  "neighbourhoodEn": "Walk to the cafés and tavernas of Petralona or follow the paths up Philopappos Hill for views across Athens. Petralona metro station is about five minutes away on foot.",
   "photos": [
     {
-      "_type": "image",
-      "asset": {
-        "_type": "reference",
-        "_ref": "image-20b479b0e072db385441b3159fd6442d9ebf9758-6070x4552-webp"
-      },
       "_key": "photo20",
-      "en": "Sunlit bedroom",
-      "el": "Φωτεινό υπνοδωμάτιο"
-    },
-    {
       "_type": "image",
       "asset": {
-        "_type": "reference",
-        "_ref": "image-aacb39e94a501b12dd420a8ecb443dd8b500dbd1-6000x4000-webp"
+        "_ref": "image-20b479b0e072db385441b3159fd6442d9ebf9758-6070x4552-webp",
+        "_type": "reference"
       },
+      "el": "Φωτεινό υπνοδωμάτιο",
+      "en": "Sunlit bedroom"
+    },
+    {
       "_key": "photo2",
-      "en": "Living room",
-      "el": "Καθιστικό"
-    },
-    {
       "_type": "image",
       "asset": {
-        "_type": "reference",
-        "_ref": "image-63eaae7dbfefa262b19217fbe3aa5c1463400a88-6226x4670-webp"
+        "_ref": "image-aacb39e94a501b12dd420a8ecb443dd8b500dbd1-6000x4000-webp",
+        "_type": "reference"
       },
+      "el": "Καθιστικό",
+      "en": "Living room"
+    },
+    {
       "_key": "photo4",
-      "en": "Second bedroom",
-      "el": "Δεύτερο υπνοδωμάτιο"
-    },
-    {
       "_type": "image",
       "asset": {
-        "_type": "reference",
-        "_ref": "image-60dba20e912dc0a6bf9c550f014d9cef727f3875-3829x5095-webp"
+        "_ref": "image-63eaae7dbfefa262b19217fbe3aa5c1463400a88-6226x4670-webp",
+        "_type": "reference"
       },
+      "el": "Δεύτερο υπνοδωμάτιο",
+      "en": "Second bedroom"
+    },
+    {
       "_key": "photo17",
-      "en": "Kitchen",
-      "el": "Κουζίνα"
-    },
-    {
       "_type": "image",
       "asset": {
-        "_type": "reference",
-        "_ref": "image-d53f69812c689f04f00610173e3cb04825bbcaf2-3495x5243-webp"
+        "_ref": "image-60dba20e912dc0a6bf9c550f014d9cef727f3875-3829x5095-webp",
+        "_type": "reference"
       },
+      "el": "Κουζίνα",
+      "en": "Kitchen"
+    },
+    {
       "_key": "photo7",
-      "en": "Private balcony",
-      "el": "Ιδιωτικό μπαλκόνι"
-    },
-    {
       "_type": "image",
       "asset": {
-        "_type": "reference",
-        "_ref": "image-b68f8e3c74abc05b99c28b2c4430438d51511a58-3680x5520-webp"
+        "_ref": "image-d53f69812c689f04f00610173e3cb04825bbcaf2-3495x5243-webp",
+        "_type": "reference"
       },
+      "el": "Ιδιωτικό μπαλκόνι",
+      "en": "Private balcony"
+    },
+    {
       "_key": "photo15",
-      "en": "Dining area",
-      "el": "Τραπεζαρία"
-    },
-    {
       "_type": "image",
       "asset": {
-        "_type": "reference",
-        "_ref": "image-47184d7bc201726a9b2dbb1872c8f0e597a9f44d-7052x5288-webp"
+        "_ref": "image-b68f8e3c74abc05b99c28b2c4430438d51511a58-3680x5520-webp",
+        "_type": "reference"
       },
+      "el": "Τραπεζαρία",
+      "en": "Dining area"
+    },
+    {
       "_key": "photo1",
-      "en": "Double bed",
-      "el": "Διπλό κρεβάτι"
-    },
-    {
       "_type": "image",
       "asset": {
-        "_type": "reference",
-        "_ref": "image-b0d5ade0b40fe92ae84bf90b9e2bde25cb1abc92-3833x5110-webp"
+        "_ref": "image-47184d7bc201726a9b2dbb1872c8f0e597a9f44d-7052x5288-webp",
+        "_type": "reference"
       },
+      "el": "Διπλό κρεβάτι",
+      "en": "Double bed"
+    },
+    {
       "_key": "photo18",
-      "en": "Kitchen appliances",
-      "el": "Εξοπλισμός κουζίνας"
-    },
-    {
       "_type": "image",
       "asset": {
-        "_type": "reference",
-        "_ref": "image-f764fc3339aad2eb2c439e91c99b9daf381766cb-4247x6371-webp"
+        "_ref": "image-b0d5ade0b40fe92ae84bf90b9e2bde25cb1abc92-3833x5110-webp",
+        "_type": "reference"
       },
+      "el": "Εξοπλισμός κουζίνας",
+      "en": "Kitchen appliances"
+    },
+    {
       "_key": "photo21",
-      "en": "Bathroom",
-      "el": "Μπάνιο"
-    },
-    {
       "_type": "image",
       "asset": {
-        "_type": "reference",
-        "_ref": "image-fed39964a66146f5860afd3bce8af3e4cacbd7c1-3825x5738-webp"
+        "_ref": "image-f764fc3339aad2eb2c439e91c99b9daf381766cb-4247x6371-webp",
+        "_type": "reference"
       },
+      "el": "Μπάνιο",
+      "en": "Bathroom"
+    },
+    {
       "_key": "photo5",
-      "en": "Sofa bed",
-      "el": "Καναπές κρεβάτι"
-    },
-    {
       "_type": "image",
       "asset": {
-        "_type": "reference",
-        "_ref": "image-056c23aec23322c21d835d8dba87a40fc581248e-3829x5743-webp"
+        "_ref": "image-fed39964a66146f5860afd3bce8af3e4cacbd7c1-3825x5738-webp",
+        "_type": "reference"
       },
+      "el": "Καναπές κρεβάτι",
+      "en": "Sofa bed"
+    },
+    {
       "_key": "photo19",
-      "en": "Bedroom by the window",
-      "el": "Υπνοδωμάτιο με παράθυρο"
-    },
-    {
       "_type": "image",
       "asset": {
-        "_type": "reference",
-        "_ref": "image-f06a6ecb670a93cf8f6941e166718548d8ddbc97-3829x5743-webp"
+        "_ref": "image-056c23aec23322c21d835d8dba87a40fc581248e-3829x5743-webp",
+        "_type": "reference"
       },
+      "el": "Υπνοδωμάτιο με παράθυρο",
+      "en": "Bedroom by the window"
+    },
+    {
       "_key": "photo22",
-      "en": "Washing machine",
-      "el": "Πλυντήριο ρούχων"
-    },
-    {
       "_type": "image",
       "asset": {
-        "_type": "reference",
-        "_ref": "image-71750092003e853ff6608f9f0030677a4599fb32-960x600-webp"
+        "_ref": "image-f06a6ecb670a93cf8f6941e166718548d8ddbc97-3829x5743-webp",
+        "_type": "reference"
       },
+      "el": "Πλυντήριο ρούχων",
+      "en": "Washing machine"
+    },
+    {
       "_key": "photo25",
-      "en": "Petralona",
-      "el": "Πετράλωνα"
+      "_type": "image",
+      "asset": {
+        "_ref": "image-71750092003e853ff6608f9f0030677a4599fb32-960x600-webp",
+        "_type": "reference"
+      },
+      "el": "Πετράλωνα",
+      "en": "Petralona"
+    }
+  ],
+  "title": "Athenian Petralona Suite",
+  "whatsapp": "+30 694 460 3048",
+  "offers": [
+    {
+      "_key": "offers0",
+      "_type": "offersItem",
+      "titleEn": "Spring",
+      "titleEl": "Άνοιξη",
+      "bodyEn": "March – May",
+      "bodyEl": "Μάρτιος – Μάιος"
+    },
+    {
+      "_key": "offers1",
+      "_type": "offersItem",
+      "titleEn": "Summer",
+      "titleEl": "Καλοκαίρι",
+      "bodyEn": "June – August",
+      "bodyEl": "Ιούνιος – Αύγουστος"
+    },
+    {
+      "_key": "offers2",
+      "_type": "offersItem",
+      "titleEn": "Autumn",
+      "titleEl": "Φθινόπωρο",
+      "bodyEn": "September – November",
+      "bodyEl": "Σεπτέμβριος – Νοέμβριος"
+    },
+    {
+      "_key": "offers3",
+      "_type": "offersItem",
+      "titleEn": "Winter",
+      "titleEl": "Χειμώνας",
+      "bodyEn": "December – February",
+      "bodyEl": "Δεκέμβριος – Φεβρουάριος"
+    }
+  ],
+  "faq": [
+    {
+      "_key": "faq0",
+      "_type": "faqItem",
+      "titleEn": "How many people can stay?",
+      "titleEl": "Πόσα άτομα μπορούν να μείνουν;",
+      "bodyEn": "Up to six guests, with two double beds in separate bedrooms and a double sofa bed in the living room.",
+      "bodyEl": "Έως έξι άτομα, σε δύο υπνοδωμάτια με διπλά κρεβάτια και έναν διπλό καναπέ κρεβάτι στο καθιστικό."
+    },
+    {
+      "_key": "faq1",
+      "_type": "faqItem",
+      "titleEn": "What time can I check in?",
+      "titleEl": "Τι ώρα μπορώ να κάνω check-in;",
+      "bodyEn": "Check-in starts at 15:00. If you plan to arrive earlier, contact us before your trip to check availability.",
+      "bodyEl": "Η άφιξη γίνεται από τις 15:00. Αν σκοπεύετε να φτάσετε νωρίτερα, επικοινωνήστε μαζί μας για να ελέγξουμε τη διαθεσιμότητα."
+    },
+    {
+      "_key": "faq2",
+      "_type": "faqItem",
+      "titleEn": "How far is the metro?",
+      "titleEl": "Πόσο κοντά είναι το μετρό;",
+      "bodyEn": "Petralona station is about five minutes away on foot. Take Line 1 towards Kifisia for Thissio and Monastiraki.",
+      "bodyEl": "Ο σταθμός Πετράλωνα απέχει περίπου πέντε λεπτά με τα πόδια. Με τη γραμμή 1 προς Κηφισιά θα φτάσετε στο Θησείο και το Μοναστηράκι."
+    },
+    {
+      "_key": "faq3",
+      "_type": "faqItem",
+      "titleEn": "Are pets welcome?",
+      "titleEl": "Επιτρέπονται τα κατοικίδια;",
+      "bodyEn": "Small pets are welcome. Contact us before booking to confirm the charge for your stay.",
+      "bodyEl": "Δεχόμαστε μικρά κατοικίδια. Επικοινωνήστε μαζί μας πριν από την κράτηση για να επιβεβαιώσετε την πρόσθετη χρέωση."
+    },
+    {
+      "_key": "faq4",
+      "_type": "faqItem",
+      "titleEn": "Is smoking allowed?",
+      "titleEl": "Επιτρέπεται το κάπνισμα;",
+      "bodyEn": "Smoking is not permitted inside the apartment.",
+      "bodyEl": "Το κάπνισμα δεν επιτρέπεται μέσα στο διαμέρισμα."
+    },
+    {
+      "_key": "faq5",
+      "_type": "faqItem",
+      "titleEn": "How do I request a seasonal rate?",
+      "titleEl": "Πώς ζητώ εποχική προσφορά;",
+      "bodyEn": "Choose a season, add your dates and number of guests, then send the message on WhatsApp. Your enquiry does not reserve the apartment.",
+      "bodyEl": "Επιλέξτε εποχή, συμπληρώστε ημερομηνίες και αριθμό επισκεπτών και στείλτε το μήνυμα στο WhatsApp. Το αίτημα δεν αποτελεί κράτηση."
     }
   ]
 }

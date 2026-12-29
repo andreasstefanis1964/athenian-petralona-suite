@@ -12,6 +12,17 @@ function page(doc){
 }
 async function handle(request){
  const path=new URL(request.url).pathname
+ if(path==='/weather'){
+  try{
+   const r=await fetch('https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=37.9675&lon=23.7075',{
+    headers:{'User-Agent':'PetralonaSuite/1.0 https://athenian-petralona-suite.com/'},
+    cf:{cacheEverything:true,cacheTtlByStatus:{'200-299':3600,'400-599':0}},signal:AbortSignal.timeout(6000)
+   })
+   if(!r.ok)throw Error()
+   const series=(await r.json()).properties.timeseries
+   return Response.json(series.slice(0,68).map(x=>[x.time,x.data.instant.details.air_temperature,x.data.next_1_hours?.summary.symbol_code]),{headers:{'Cache-Control':'public,max-age=900'}})
+  }catch{return new Response(null,{status:503})}
+ }
  if(!['/','/el','/el/','/index.html'].includes(path))return new Response('Not found',{status:404})
  let doc
  try{

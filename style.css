@@ -17,7 +17,7 @@ header{margin:0 4.7vw;height:108px;border-bottom:1px solid #ffffff54}
 nav,.actions{gap:2.5vw;font-size:.95rem}
 nav a:hover,.langs a:hover,footer a:hover{text-decoration:underline;text-underline-offset:6px}
 .langs{gap:9px;font-size:.875rem}
-.langs span{opacity:.55}
+.langs>span{opacity:.55}
 .langs a[aria-current]{border-bottom:1px solid;padding-block:4px}
 .pill{background:#fffaf0;color:#3a2a1e;border-radius:40px;padding:16px 27px;font-size:.96rem;transition:.2s}
 .pill:hover,#book a:hover{background:#eed4c0;color:#38251a}
@@ -118,3 +118,85 @@ li{padding:15px 0}
 @media(max-width:385px){.actions{gap:9px}.brand svg{display:none}.actions .pill{padding:11px}.facts span{padding:0 2vw}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(min-width:1001px) and (max-height:740px){.hero{height:100svh;min-height:570px}h1{font-size:min(7.8vw,14svh)}.intro{bottom:21%}header{height:90px}}
+
+nav{gap:1.75vw}
+.more{position:relative}
+#jump{position:absolute;background:#fffaf0;color:var(--ink);border-radius:8px;top:calc(100% + 15px);right:0;box-shadow:0 12px 30px #1c120d29;width:max-content;padding:12px;z-index:5}
+#jump a{display:block;padding:12px}
+#amenities li{display:flex;align-items:center;gap:15px}
+#amenities li:before{display:none}
+#amenities svg{color:var(--rust);width:29px;height:29px;flex-shrink:0}
+#weather,#forecast,#categories,#routes,#quote,#destinations button{display:flex;align-items:center;gap:18px}
+#weather{justify-content:space-between;padding:24px 3vw;background:#eee8dd;margin-bottom:38px}
+#weather a,#routes a{text-decoration:underline;text-underline-offset:4px}
+#weather small,#seasons small,.places small{display:block;font-size:.88rem;line-height:1.5;color:#685549;margin-top:8px}
+#forecast{gap:3vw}
+#forecast small{margin:0 0 6px}
+#forecast strong{white-space:nowrap;font-size:1.05rem}
+#categories{gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{border:1px solid #c5b6a8;border-radius:40px;padding:12px 22px}
+.filters button[aria-pressed=true],#quote button{background:var(--rust);border-color:var(--rust);color:white}
+.maplayout,.travel,#seasons{display:grid;grid-template-columns:1.55fr 1fr;gap:4vw}
+#map{min-height:450px;z-index:0;background:#e8e4da}
+.spot{border-radius:50%;background:#a84929;color:white;border:2px solid white;display:grid;place-items:center;box-shadow:0 3px 8px #0004;font:bold 16px Arial}
+.house{background:#30271e;font-size:22px}
+#destinations button{padding:18px 4px;justify-content:space-between;width:100%;text-align:left;border-bottom:1px solid #cdbfae}
+#destinations button:before{content:counter(point);color:#785a49;border:1px solid #cdbfae;border-radius:50%;min-width:28px;line-height:28px;text-align:center}
+#destinations{counter-reset:point}
+#destinations button{counter-increment:point}
+#destinations button[aria-pressed=true]:before{background:var(--rust);color:white}
+#destinations button[aria-pressed=true]{color:var(--rust);font-weight:bold}
+#destinations span{font-size:.9rem;white-space:nowrap;margin-left:auto}
+#routes{margin-top:18px;color:var(--rust);flex-wrap:wrap}
+.travel{grid-template-columns:1fr 1fr;gap:7vw;margin-top:44px}
+h3,#seasons strong{font:normal 2rem Georgia,serif;letter-spacing:-.03em;margin:0}
+.travel a{margin-top:12px}
+#arrival,#faq{background:#eee8dd}
+#seasons{grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0}
+#seasons button{border:1px solid #cdbfae;padding:26px 8px;border-radius:6px}
+#seasons button[aria-pressed=true]{background:#f4e4d7;box-shadow:inset 0 0 0 1px var(--rust);color:var(--rust);border-color:var(--rust)}
+#quote{align-items:flex-end;flex-wrap:wrap}
+#quote label{flex:1;min-width:140px}
+#quote input,#quote select{padding:12px;width:100%;height:50px;min-width:0;background:transparent;color:inherit;font:inherit;border:1px solid #bfad9d;border-radius:5px;margin-top:10px}
+#quote button:hover{background:#6f301d}
+#answers{margin-top:40px}
+details{border-bottom:1px solid #cbbca9}
+summary{cursor:pointer;list-style:none;padding:24px 0;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:1.15rem}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';color:var(--rust);font-size:1.5rem}
+details[open] summary:after{content:'−'}
+details p{max-width:760px;margin-top:0}
+@media(max-width:1120px){
+#menu{display:block;font-size:23px}
+nav{display:none;position:absolute;top:82px;right:4vw;background:#faf7f0;color:var(--ink);padding:24px;z-index:3;gap:18px;box-shadow:0 6px 24px #0002;max-height:75svh;overflow:auto}
+nav.open{display:grid}
+#more{display:none}
+#jump,#jump[hidden]{display:grid;position:static;gap:18px;padding:0;box-shadow:none;background:transparent}
+#jump a{padding:0}
+}
+@media(max-width:900px){
+.maplayout,.travel{grid-template-columns:1fr;gap:40px}
+#map{min-height:365px}
+#weather{flex-direction:column;align-items:stretch}
+#forecast{justify-content:space-between}
+#seasons{grid-template-columns:1fr 1fr}
+}
+@media(max-width:680px){
+#categories{gap:6px}
+.filters button{font-size:.87rem;padding:11px 9px}
+#weather{padding:18px 12px}
+#forecast strong{font-size:.85rem;white-space:normal;display:block}
+#forecast{align-items:flex-start}
+#seasons{gap:8px}
+#seasons strong{font-size:1.4rem}
+#seasons small{font-size:.8rem}
+#quote{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#quote label{min-width:0}
+#quote input{font-size:.91rem;padding:5px}
+#quote button{grid-column:span 2}
+#map{min-height:330px}
+.langs a{font-size:1.2rem}
+.langs a span{display:none}
+}
+@media(max-width:390px){#categories button{flex:auto;font-size:.8rem;padding:11px 5px}#seasons button{padding-inline:3px}}
+

@@ -4,7 +4,7 @@
 <title>Athenian Petralona Suite · Athens</title>
 <meta name="description" content="A two-bedroom apartment with a private balcony in Petralona, Athens, for up to six guests.">
 <meta name="robots" content="noindex">
-<style>/*STYLE*/</style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous"><style>/*STYLE*/</style>
 </head><body>
 <svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
@@ -19,8 +19,8 @@
 <img id="cover" fetchpriority="high" src="COVER" alt="">
 <header>
 <a href="#home" class="brand"><svg viewBox="0 0 50 54" aria-hidden="true"><path d="M4 50V25a21 21 0 0 1 42 0v25ZM9 49V25a16 16 0 0 1 32 0v24M9 35h32M9 40q9-4 17 0t15 0M9 45q9-4 17 0t15 0M18 35a7 7 0 0 1 14 0M25 25v-7m-5 8-3-6m-1 10-5-3m19-1 3-6m1 10 5-3"/></svg><span>Athenian<small>PETRALONA SUITE</small></span></a>
-<nav id="links"><a href="#suite" data-t="The Suite|Η σουίτα"></a><a href="#gallery" data-t="Gallery|Φωτογραφίες"></a><a href="#amenities" data-t="Amenities|Παροχές"></a><a href="#location" data-t="Location|Τοποθεσία"></a></nav>
-<div class="actions"><div class="langs"><a href="/" lang="en">EN</a><span>/</span><a href="/el/" lang="el">EL</a></div><button class="pill" data-book data-t="Book your stay|Κράτηση"></button><button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu">☰</button></div>
+<nav id="links"><a href="#suite" data-t="The Suite|Η σουίτα"></a><a href="#gallery" data-t="Gallery|Φωτογραφίες"></a><a href="#amenities" data-t="Amenities|Παροχές"></a><a href="#location" data-t="Location|Τοποθεσία"></a><div class="more"><button id="more" aria-expanded="false" aria-controls="jump" data-t="More ⌄|Περισσότερα ⌄"></button><div id="jump" hidden><a href="#guide" data-t="Map &amp; weather|Χάρτης και καιρός"></a><a href="#arrival" data-t="Getting here|Πρόσβαση"></a><a href="#offers" data-t="Seasonal offers|Εποχικές προσφορές"></a><a href="#faq" data-t="FAQs|Συχνές ερωτήσεις"></a></div></div></nav>
+<div class="actions"><div class="langs"><a href="/" lang="en" aria-label="English">🇬🇧<span> EN</span></a><span>/</span><a href="/el/" lang="el" aria-label="Ελληνικά">🇬🇷<span> EL</span></a></div><button class="pill" data-book data-t="Book your stay|Κράτηση"></button><button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu">☰</button></div>
 </header>
 <div class="intro">
 <div class="eyebrow"><svg><use href="#pin"/></svg><span data-t="Petralona, Athens|Πετράλωνα, Αθήνα"></span></div>
@@ -33,6 +33,35 @@
 <section id="gallery"><div class="title"><h2 data-t="Inside the suite|Οι χώροι μας"></h2><button class="line" id="all"><svg><use href="#grid"/></svg><span data-t="All photos|Όλες οι φωτογραφίες"></span></button></div><div class="tiles"></div></section>
 <section id="amenities"><div class="label" data-t="Amenities|Παροχές"></div><h2 data-t="At home in Petralona|Σαν στο σπίτι σας"></h2><ul></ul><p data-t="Check-in from 15:00 · Non-smoking apartment|Άφιξη από τις 15:00 · Δεν επιτρέπεται το κάπνισμα"></p></section>
 <section class="split" id="location"><img id="street" loading="lazy" alt=""><article><div class="label" data-t="Location|Τοποθεσία"></div><h2 data-t="Around Petralona|Στα Πετράλωνα"></h2><p id="neighbourhood"></p><p id="address"></p><a class="line" href="https://maps.google.com/?q=37.9675,23.7075278" target="_blank" rel="noopener" data-t="Open Google Maps|Δείτε στον χάρτη"></a></article></section>
+<section id="guide">
+<div class="label" data-t="Your local guide|Οδηγός πόλης"></div>
+<div class="title"><h2 data-t="Explore Athens|Εξερευνήστε την Αθήνα"></h2></div>
+<div id="weather">
+<div><strong data-t="Petralona forecast|Πρόγνωση για τα Πετράλωνα"></strong><small><a href="https://www.yr.no/en/forecast/daily-table/2-264371/Greece/Attica/Nomarch%C3%ADa%20Ath%C3%ADnas/Athens" target="_blank" rel="noopener">MET Norway</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></div>
+<div id="forecast" aria-live="polite" data-t="Loading forecast…|Φόρτωση πρόγνωσης…"></div></div>
+<div class="filters" id="categories"><button data-t="Sights|Αξιοθέατα"></button><button data-t="Going out|Διασκέδαση"></button><button data-t="Beaches|Παραλίες"></button></div>
+<div class="maplayout"><div id="map"></div><div class="places"><div id="destinations"></div>
+<small data-t="Approximate straight-line distances from the suite.|Ενδεικτικές αποστάσεις σε ευθεία γραμμή από τη σουίτα."></small>
+<p id="placeinfo" aria-live="polite"></p>
+<strong data-t="Directions from the suite|Διαδρομή από τη σουίτα"></strong>
+<div id="routes"><a data-t="Walk|Με τα πόδια"></a><a data-t="Transit|Με ΜΜΜ"></a><a data-t="Drive|Με ΙΧ"></a></div></div></div>
+</section>
+<section id="arrival"><div class="label" data-t="Getting here|Πρόσβαση"></div><h2 data-t="Arriving in Petralona|Πώς θα έρθετε"></h2>
+<div class="travel"><article><h3 data-t="From Athens airport|Από το αεροδρόμιο"></h3>
+<p data-t="Fly to Athens International Airport (ATH). Follow the train signs and take Metro Line 3 towards Dimotiko Theatro. At Monastiraki, change to Line 1 towards Piraeus. Get off at Petralona, two stops later. The suite is about a five-minute walk away.|Προσγειωθείτε στο «Ελευθέριος Βενιζέλος» (ATH). Ακολουθήστε τις πινακίδες για το μετρό και πάρτε τη γραμμή 3 προς Δημοτικό Θέατρο. Στο Μοναστηράκι αλλάξτε στη γραμμή 1 προς Πειραιά. Κατεβείτε δύο στάσεις μετά, στα Πετράλωνα. Η σουίτα απέχει περίπου πέντε λεπτά με τα πόδια."></p>
+<a class="line" href="https://www.stasy.gr/en/timetables/line-3/" data-t="Check Metro schedules|Δρομολόγια μετρό"></a>
+<a class="line" id="walkhome" data-t="Walk from Petralona station|Με τα πόδια από τον σταθμό"></a></article>
+<article><h3 data-t="By car|Με αυτοκίνητο"></h3><p data-t="From the airport, take Attiki Odos (A6, toll road) towards Elefsina. Follow signs for Athens via Kifisos Avenue towards Piraeus. Head towards central Athens via Petrou Ralli, then follow navigation through Kato Petralona to 12 Athineou. Check live traffic and one-way streets before setting off.|Από το αεροδρόμιο πάρτε την Αττική Οδό (Α6, με διόδια) προς Ελευσίνα. Ακολουθήστε την έξοδο για Αθήνα μέσω της λεωφόρου Κηφισού προς Πειραιά. Στρίψτε στην Πέτρου Ράλλη προς κέντρο και ακολουθήστε την πλοήγηση στα Κάτω Πετράλωνα μέχρι την Αθηναίου 12. Ελέγξτε την κίνηση και τις μονοδρομήσεις πριν ξεκινήσετε."></p>
+<a class="line" id="airport" data-t="Drive from the airport|Οδήγηση από το αεροδρόμιο"></a><a class="line" id="drive" data-t="Drive from my location|Από τη θέση μου"></a></article></div></section>
+<section id="offers"><div class="label" data-t="Seasonal offers|Εποχικές προσφορές"></div><h2 data-t="When will you visit?|Πότε θα έρθετε;"></h2>
+<p data-t="Choose a season to request a personalised quote on WhatsApp. Your dates are only reserved after booking.|Επιλέξτε εποχή για να ζητήσετε προσωπική προσφορά μέσω WhatsApp. Το αίτημα δεν δεσμεύει ημερομηνίες."></p>
+<div id="seasons"></div>
+<form id="quote">
+<label><span data-t="Check-in|Άφιξη"></span><input type="date" name="arrival" required></label>
+<label><span data-t="Check-out|Αναχώρηση"></span><input type="date" name="departure" required></label>
+<label><span data-t="Guests|Άτομα"></span><select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<button class="pill" data-t="Request on WhatsApp|Αίτημα στο WhatsApp"></button></form></section>
+<section id="faq"><div class="label" data-t="FAQs|Χρήσιμες πληροφορίες"></div><h2 data-t="Frequently asked questions|Συχνές ερωτήσεις"></h2><div id="answers"></div></section>
 </main>
 <footer><h2>Athenian Petralona Suite</h2><button class="pill" data-book data-t="Book your stay|Κράτηση"></button><p><a id="wa"></a></p><span data-t="Registration number|Αριθμός μητρώου"></span> 00002902115</footer>
 <dialog id="book"><button class="close">×</button><h2 data-t="Book your stay|Κάντε κράτηση"></h2><p data-t="Choose where to check dates and prices.|Επιλέξτε πού θα δείτε διαθεσιμότητα και τιμές."></p><a id="direct" data-t="Book direct|Απευθείας κράτηση"></a><a id="airbnb">Airbnb</a><a id="booking">Booking.com</a></dialog>
