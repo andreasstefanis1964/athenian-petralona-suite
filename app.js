@@ -377,3 +377,20 @@ function stickyHeader(){
 }
 addEventListener('scroll',stickyHeader,{passive:true})
 stickyHeader()
+
+$('#readAir').href=$('#airbnb').href+'#reviews'
+for(const item of data.reviews||[]){
+ const card=element('article',$('#comments'))
+ const src=element('a',card,item.platform)
+ src.href=$(item.platform==='Airbnb'?'#readAir':'#readBooking').href
+ element('strong',src,item.score)
+ const quote=element('blockquote',card,item['text'+suffix])
+ quote.cite=src.href
+ const guest=item.guest==='Anonymous'?tr('Anonymous','Ανώνυμη κριτική'):item.guest
+ element('b',card,guest)
+ const date=new Date(item.month+'-01T12:00:00Z').toLocaleDateString(lang,{month:'long',year:'numeric'})
+ const note=lang===item.original?'':item.original==='en'?' · Μετάφραση από αγγλικά':' · Translated from Greek'
+ element('small',card,date+note)
+}
+$$('#reviews a').forEach(a=>{a.rel='noopener';a.target='_blank'})
+$('footer .brand').ariaLabel=tr('Athenian Petralona Suite · Back to top','Athenian Petralona Suite · Επιστροφή στην κορυφή')

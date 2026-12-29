@@ -228,5 +228,73 @@
     }
   ],
   "title": "Athenian Petralona Suite",
-  "whatsapp": "+30 694 460 3048"
+  "whatsapp": "+30 694 460 3048",
+  "reviews": [
+    {
+      "_type": "guestReview",
+      "_key": "stay0",
+      "guest": "Pierre-Yves",
+      "month": "2026-09",
+      "original": "en",
+      "textEn": "Nothing to say, all was perfect",
+      "textEl": "Δεν έχω κάτι να προσθέσω, όλα ήταν τέλεια.",
+      "platform": "Airbnb",
+      "score": "5/5"
+    },
+    {
+      "_type": "guestReview",
+      "_key": "stay1",
+      "guest": "Anonymous",
+      "month": "2025-09",
+      "original": "en",
+      "textEn": "Very clean and comfortable in a safe area close to the metro.",
+      "textEl": "Πολύ καθαρό και άνετο, σε ασφαλή περιοχή κοντά στο μετρό.",
+      "platform": "Booking.com",
+      "score": "10/10"
+    },
+    {
+      "_type": "guestReview",
+      "_key": "stay2",
+      "guest": "Αθανασία",
+      "month": "2025-06",
+      "original": "el",
+      "textEn": "Easy access to public transport, close to places to eat …",
+      "textEl": "Εύκολη πρόσβαση στα μέσα μαζικής μεταφοράς, κοντά σε μαγαζιά για φαγητό …",
+      "platform": "Airbnb",
+      "score": "5/5"
+    },
+    {
+      "_type": "guestReview",
+      "_key": "stay3",
+      "guest": "Huibin",
+      "month": "2025-08",
+      "original": "en",
+      "textEn": "The host is very responsive.",
+      "textEl": "Η οικοδέσποινα ανταποκρίνεται πολύ γρήγορα.",
+      "platform": "Booking.com",
+      "score": "10/10"
+    },
+    {
+      "_type": "guestReview",
+      "_key": "stay4",
+      "guest": "Mara",
+      "month": "2025-02",
+      "original": "el",
+      "textEn": "… the house was very clean with wonderful beds!",
+      "textEl": "… το σπίτι πολύ καθαρό με υπέροχα κρεβάτια!",
+      "platform": "Airbnb",
+      "score": "5/5"
+    },
+    {
+      "_type": "guestReview",
+      "_key": "stay5",
+      "guest": "Jurida",
+      "month": "2025-03",
+      "original": "en",
+      "textEn": "The host was very friendly. I recommend it.",
+      "textEl": "Η οικοδέσποινα ήταν πολύ φιλική. Το συνιστώ.",
+      "platform": "Booking.com",
+      "score": "10/10"
+    }
+  ]
 }

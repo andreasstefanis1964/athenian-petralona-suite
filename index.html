@@ -16,7 +16,7 @@
 </defs></svg>
 <header>
 <a href="#home" class="brand"><svg viewBox="0 0 50 54" aria-hidden="true"><path d="M4 50V25a21 21 0 0 1 42 0v25ZM9 49V25a16 16 0 0 1 32 0v24M9 35h32M9 40q9-4 17 0t15 0M9 45q9-4 17 0t15 0M18 35a7 7 0 0 1 14 0M25 25v-7m-5 8-3-6m-1 10-5-3m19-1 3-6m1 10 5-3"/></svg><span>Athenian<small>PETRALONA SUITE</small></span></a>
-<nav id="links"><a href="#suite" data-t="The Suite|Η σουίτα"></a><a href="#gallery" data-t="Gallery|Φωτογραφίες"></a><a href="#amenities" data-t="Amenities|Παροχές"></a><a href="#location" data-t="Location|Τοποθεσία"></a><div class="more"><button id="more" aria-expanded="false" aria-controls="jump" data-t="More ⌄|Περισσότερα ⌄"></button><div id="jump" hidden><a href="#guide" data-t="Map &amp; weather|Χάρτης και καιρός"></a><a href="#arrival" data-t="Getting here|Πρόσβαση"></a><a href="#offers" data-t="Seasonal offers|Εποχικές προσφορές"></a><a href="#faq" data-t="FAQs|Συχνές ερωτήσεις"></a></div></div></nav>
+<nav id="links"><a href="#suite" data-t="The Suite|Η σουίτα"></a><a href="#gallery" data-t="Gallery|Φωτογραφίες"></a><a href="#amenities" data-t="Amenities|Παροχές"></a><a href="#location" data-t="Location|Τοποθεσία"></a><div class="more"><button id="more" aria-expanded="false" aria-controls="jump" data-t="More ⌄|Περισσότερα ⌄"></button><div id="jump" hidden><a href="#guide" data-t="Map &amp; weather|Χάρτης και καιρός"></a><a href="#arrival" data-t="Getting here|Πρόσβαση"></a><a href="#offers" data-t="Seasonal offers|Εποχικές προσφορές"></a><a href="#reviews" data-t="Guest reviews|Κριτικές"></a><a href="#faq" data-t="FAQs|Συχνές ερωτήσεις"></a></div></div></nav>
 <div class="actions"><div class="langs"><a href="/" lang="en" aria-label="English">🇬🇧<span> EN</span></a><span>/</span><a href="/el/" lang="el" aria-label="Ελληνικά">🇬🇷<span> EL</span></a></div><button class="pill" data-book data-t="Book your stay|Κράτηση"></button><button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu">☰</button></div>
 </header>
 <main>
@@ -43,6 +43,13 @@
 <section class="split" id="suite"><article><div class="label" data-t="The suite|Η σουίτα"></div><h2 id="heading"></h2><p id="description"></p><button class="pill" data-book data-t="Check availability|Έλεγχος διαθεσιμότητας"></button></article><img id="living" alt=""></section>
 <section id="gallery"><div class="title"><h2 data-t="Inside the suite|Οι χώροι μας"></h2><button class="line" id="all"><svg><use href="#grid"/></svg><span data-t="All photos|Όλες οι φωτογραφίες"></span></button></div><div class="tiles"></div></section>
 <section id="amenities"><div class="label" data-t="Amenities|Παροχές"></div><h2 data-t="At home in Petralona|Σαν στο σπίτι σας"></h2><ul></ul><div class="rules"><p><strong data-t="Arrival &amp; departure|Άφιξη και αναχώρηση"></strong><span id="hours"></span></p><p><strong data-t="House rules|Κανόνες διαμονής"></strong><span id="rulesText"></span></p></div></section>
+<section id="reviews">
+<div class="label" data-t="Guest reviews|Κριτικές επισκεπτών"></div>
+<h2 data-t="What guests say|Τι λένε οι επισκέπτες"></h2>
+<p data-t="Selected excerpts from Airbnb and Booking.com.|Επιλεγμένα αποσπάσματα από Airbnb και Booking.com."></p>
+<div id="comments"></div>
+<div class="reviewLinks"><a class="line" id="readAir" data-t="All Airbnb reviews|Όλες οι κριτικές στο Airbnb"></a><a class="line" id="readBooking" href="https://www.booking.com/reviews/gr/hotel/athenian-retreat.html" data-t="Reviews on Booking.com|Κριτικές στην Booking.com"></a></div>
+</section>
 <section class="split" id="location"><img id="street" loading="lazy" alt=""><article><div class="label" data-t="Location|Τοποθεσία"></div><h2 data-t="Around Petralona|Στα Πετράλωνα"></h2><p id="neighbourhood"></p><p id="address"></p><a class="line" href="https://maps.google.com/?q=37.9675,23.7075278" target="_blank" rel="noopener" data-t="Open Google Maps|Δείτε στον χάρτη"></a></article></section>
 <section id="guide">
 <div class="label" data-t="Your local guide|Οδηγός πόλης"></div>
@@ -78,11 +85,11 @@
 <button class="pill" data-t="Request on WhatsApp|Αίτημα στο WhatsApp"></button></form><details class="credits"><summary data-t="Seasonal photography credits|Φωτογραφίες εποχών και άδειες"></summary><div id="photographers"></div></details></section>
 <section id="faq"><div class="label" data-t="FAQs|Χρήσιμες πληροφορίες"></div><h2 data-t="Frequently asked questions|Συχνές ερωτήσεις"></h2><div id="answers"></div></section>
 </main>
-<footer id="contact"><h2>Athenian Petralona Suite</h2><button class="pill" data-book data-t="Book your stay|Κράτηση"></button><p><a id="wa"></a></p><div class="sitemap">
+<footer id="contact"><a href="#home" class="brand"><svg viewBox="0 0 50 54" aria-hidden="true"><path d="M4 50V25a21 21 0 0 1 42 0v25ZM9 49V25a16 16 0 0 1 32 0v24M9 35h32M9 40q9-4 17 0t15 0M9 45q9-4 17 0t15 0M18 35a7 7 0 0 1 14 0M25 25v-7m-5 8-3-6m-1 10-5-3m19-1 3-6m1 10 5-3"/></svg><span>Athenian<small>PETRALONA SUITE</small></span></a><button class="pill" data-book data-t="Book your stay|Κράτηση"></button><p><a id="wa"></a></p><div class="sitemap">
 <div><h3 data-t="Site map|Χάρτης ιστοσελίδας"></h3>
 <a href="#home" data-t="Home|Αρχική"></a><a href="#suite" data-t="The suite|Η σουίτα"></a><a href="#gallery" data-t="Gallery|Φωτογραφίες"></a><a href="#amenities" data-t="Amenities|Παροχές"></a></div>
 <div><h3 data-t="Explore|Εξερεύνηση"></h3>
-<a href="#location" data-t="Neighbourhood|Η γειτονιά"></a><a href="#guide" data-t="Map &amp; weather|Χάρτης και καιρός"></a><a href="#arrival" data-t="Getting here|Πρόσβαση"></a><a href="#faq" data-t="FAQs|Συχνές ερωτήσεις"></a></div>
+<a href="#location" data-t="Neighbourhood|Η γειτονιά"></a><a href="#guide" data-t="Map &amp; weather|Χάρτης και καιρός"></a><a href="#arrival" data-t="Getting here|Πρόσβαση"></a><a href="#reviews" data-t="Guest reviews|Κριτικές"></a><a href="#faq" data-t="FAQs|Συχνές ερωτήσεις"></a></div>
 <div><h3 data-t="Plan your stay|Διαμονή"></h3><a href="#availability" data-t="Direct booking|Απευθείας κράτηση"></a><a href="#offers" data-t="Seasonal offers|Εποχικές προσφορές"></a><a id="footPhone"></a><a id="footChat" data-t="Contact via WhatsApp|Επικοινωνία στο WhatsApp"></a></div></div>
 <span data-t="Registration number|Αριθμός μητρώου"></span> 00002902115</footer>
 <dialog id="book"><button class="close">×</button><h2 data-t="Book your stay|Κάντε κράτηση"></h2><p data-t="Search directly on RoomPanda|Αναζήτηση στη RoomPanda"></p><div id="bookWidget"></div><a id="direct" data-t="RoomPanda · Other options|RoomPanda · Άλλες επιλογές"></a><a id="airbnb">Airbnb</a><a id="booking">Booking.com</a></dialog>
